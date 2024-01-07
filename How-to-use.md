@@ -1,6 +1,4 @@
-### Basic schematic
-Basic schematic of the docker workflow:
-
+### docker workflow
 ```mermaid
 graph LR;
 	classDef green stroke:#0f3
