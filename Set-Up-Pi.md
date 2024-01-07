@@ -104,7 +104,7 @@ Alternatively
 sudo touch /usr/local/bin/dockerscript.sh
 sudo nano /usr/local/bin/dockerscript.sh
 ```
-### copy and past this into dockerscript.sh
+### Copy and past this into dockerscript.sh
 
 [dockerscript](../App/DockerScript.sh)
 
