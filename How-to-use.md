@@ -1,4 +1,4 @@
-## Basic schematic
+### Basic schematic
 Basic schematic of the docker workflow:
 
 ```mermaid
