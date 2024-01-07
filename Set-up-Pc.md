@@ -15,8 +15,6 @@ In order to setup tailscale you will need a tailscale account and a github accou
 
 * Creating a Docker hub account 
 
-* Generating Docker token (this will be used to upload your docker image from github to dockerhub)
-
 # Github
 
 * Cloning this repository 
