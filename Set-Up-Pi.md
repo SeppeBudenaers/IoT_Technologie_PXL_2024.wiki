@@ -79,14 +79,14 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 ```
 > *Reboot before next step*
 ## Logging into docker 
-### generating acces tokes
-login on docker hub. navigate to `my Account -> security` and click on New Access token. give it a name and generate it.
-### login in on IoT device
+### Generating access tokens
+Login on docker hub. Navigate to `my Account -> security` and click on New Access token. Give it a name and generate it.
+### Login in on IoT device
 ```cmd
 docker login -u [Username(docker)] -p [Access token(docker)]
 ```
 ## Dockerscript to pull and run the IoT application
-use our [dockerscript](../App/DockerScript.sh) to easly pull & run dockers 
+Use our [dockerscript](../App/DockerScript.sh) to easly pull & run dockers 
 ```cmd
 ./dockerscript.sh + [tags]
 ```
