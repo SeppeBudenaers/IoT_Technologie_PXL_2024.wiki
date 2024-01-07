@@ -28,7 +28,7 @@ graph LR;
 	end
 ```
 
-### How to use the bash script?
+### How to use `DockerScript`
 ```mermaid
 graph LR;
 	classDef red stroke:#f00
@@ -49,4 +49,21 @@ graph LR;
     choose -->|run| r;
 
 ```
+### how to use `LED_put.py`
+```mermaid
+graph BT;
+	LEDP[LED_put.py]
+	API_SERVER[api server]
+	PI[raspberry pi]
+	Spi[SPIDEV0.0]
+	LED[WS2813]
+	LEDP -- put --> API_SERVER;
+	Iot-Device -- get --> API_SERVER;
+	API_SERVER-- rgb data --> Iot-Device;
+	subgraph Iot-Device
+	PI-->Spi;
+	Spi-->LED
+	end
+```
+
 
