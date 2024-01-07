@@ -8,7 +8,7 @@ graph LR;
     	Dockerfile-->push[Commit to\nGithub];
     end
     
-    push-->GA;
+    push.->GA;
     
     subgraph Github
     	direction TB
@@ -18,7 +18,7 @@ graph LR;
     end
     
     
-    DH-->PI;
+    DH.->PI;
     
     subgraph Pi
 	    direction TB
@@ -57,9 +57,9 @@ graph BT;
 	PI[raspberry pi]
 	Spi[SPIDEV0.0]
 	LED[WS2813]
-	LEDP -- put --> API_SERVER;
-	Iot-Device -- get --> API_SERVER;
-	API_SERVER-- rgb data --> Iot-Device;
+	LEDP -. put .-> API_SERVER;
+	Iot-Device -. get .-> API_SERVER;
+	API_SERVER-. rgb data .-> Iot-Device;
 	subgraph Iot-Device
 	PI-->Spi;
 	Spi-->LED
