@@ -21,4 +21,4 @@ In order to setup tailscale you will need a tailscale account and a github accou
 
 * Adding github secrets 
 
-# Running the github action
+* commit to run the github action
