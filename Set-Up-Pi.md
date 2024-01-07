@@ -76,7 +76,7 @@ sudo apt-get update
 #installing the docker
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
-
+*Reboot before next step*
 ### Logging into docker 
 
 
