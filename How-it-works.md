@@ -30,5 +30,25 @@ graph LR;
 	end
 ```
 
+### How to use the bash script?
+```mermaid
+graph LR;
+	classDef red stroke:#f00
+    classDef cyan fill:#0ff
+    classDef empty width:0px,height:0px;
+    start([user input]):::red;
+    h[-h help function];
+    t[-t add a docker tag];
+    c[-c choose docker];
+    p[-p];
+    u[-u];
+    r[-r];
+    start-->h & t & c;
+    choose{<font color=black>OR}:::cyan;
+    t & c --- alpha[ ]:::empty --> choose;
+    choose -->|pull| p;
+    choose -->|update| u;
+    choose -->|run| r;
 
+```
 
