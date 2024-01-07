@@ -1,5 +1,5 @@
 # Setting up SSH
-## generating key 
+## Generating key 
 ```cmd
 ssh-keygen -t ed25519 "your@email.address" 
 ```
@@ -21,4 +21,4 @@ In order to setup tailscale you will need a tailscale account and a github accou
 
 * Adding github secrets 
 
-* commit to run the github action
+* Commit to run the github action
