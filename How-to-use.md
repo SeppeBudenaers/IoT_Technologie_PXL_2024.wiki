@@ -65,4 +65,19 @@ graph LR;
     choose -->|run| r;
 
 ```
-
+```mermaid
+graph RL
+	subgraph Pi
+	pos[+5v]
+	neg[GND]
+	data[p10]
+	end
+	subgraph led
+	pos2[+5v]
+	neg2[GND]
+	data2[data in]
+	end
+	pos-->pos2
+	neg-->neg2
+	data-->data2
+```
