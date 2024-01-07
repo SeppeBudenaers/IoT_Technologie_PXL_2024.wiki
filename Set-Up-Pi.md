@@ -5,7 +5,7 @@
 ```Inside the terminal
 ssh [user]@[Ip of the device]
 ```
-### authorizing Dev PC key 
+### Authorizing Dev PC key 
 
 ```Inside the terminal
 sudo mkdir /home/[user]/.ssh && sudo touch /home/[user]/.ssh/authorized_keys && sudo nano /home/[user]/.ssh/authorized_keys
